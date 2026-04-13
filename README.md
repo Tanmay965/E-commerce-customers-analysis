@@ -30,4 +30,4 @@ This project analyzes e-commerce customer data to extract meaningful insights us
 Developed a dashboard that helps in understanding customer trends, improving business decisions, and identifying high-value customers.
 
 ## Skills Demonstrated
-Data Analysis • Data Cleaning • Data Transformation • SQL • Data Visualization • Problem Solving • Python • Power BI
+Data Analysis • Data Cleaning • Data Transformation • SQL • Data Visualization • Problem Solving 
